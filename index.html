@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SarkoMarket</title>
+    <!-- CSS Modules -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/game.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>SarkoMarket</h1>
+            <div class="stats">
+                <div class="stat-box">
+                    <span id="money-display">0.00 €</span>
+                    <label>Argent</label>
+                </div>
+                <div class="stat-box">
+                    <span id="mps-display">0.00 €/s</span>
+                    <label>Revenus Passifs</label>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <!-- Customer Section -->
+            <section class="customer-section">
+                <h2>Client Actuel</h2>
+                <div id="customer-view" class="customer-view">
+                    <div id="customer-bubble" class="customer-bubble">En attente...</div>
+                    <div id="customer-barcode-display" class="barcode-display">????</div>
+                </div>
+            </section>
+
+            <section class="scanner-section">
+                <h2>Scanner</h2>
+                <div class="input-group">
+                    <input type="text" id="barcode-input" placeholder="Entrez le code barre..." autocomplete="off">
+                    <button id="scan-btn">Scanner</button>
+                </div>
+                <div id="scan-feedback" class="feedback"></div>
+                <div id="scan-history" class="history-log">
+                    <!-- Logs will appear here -->
+                </div>
+            </section>
+
+            <section class="shop-section">
+                <h2>Recrutement & Améliorations</h2>
+                <h3>Personnel</h3>
+                <div id="upgrades-list" class="upgrades-grid">
+                    <!-- Upgrades will be injected here -->
+                </div>
+                <h3>Licences Produits</h3>
+                <div id="licenses-list" class="upgrades-grid">
+                    <!-- Licenses will be injected here -->
+                </div>
+                <h3>Bonus & Optimisations</h3>
+                <div id="buffs-list" class="upgrades-grid">
+                    <!-- Buffs will be injected here -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <button id="reset-btn" style="background-color: #e74c3c; margin-top: 20px;">Réinitialiser la Sauvegarde
+            🗑️</button>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
